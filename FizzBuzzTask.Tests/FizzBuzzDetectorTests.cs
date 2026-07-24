@@ -11,7 +11,7 @@ namespace FizzBuzzTask.Tests
                 "Mary had a little lamb\n" +
                 "It's fleece was white as snow";
 
-            var result = new FizzBuzzDetector().GetOverlappings(input);
+            var result = new FizzBuzzDetector().getOverlappings(input);
 
             Assert.Equal(9, result.Count);
         }
@@ -19,7 +19,7 @@ namespace FizzBuzzTask.Tests
         [Fact]
         public void GetOverlappings_NoMatches_ReturnsZero()
         {
-            var result = new FizzBuzzDetector().GetOverlappings("hello world");
+            var result = new FizzBuzzDetector().getOverlappings("hello world");
 
             Assert.Equal("hello world", result.Result);
             Assert.Equal(0, result.Count);
@@ -28,13 +28,13 @@ namespace FizzBuzzTask.Tests
         [Fact]
         public void GetOverlappings_NullInput_Throws()
         {
-            Assert.Throws<ArgumentNullException>(() => new FizzBuzzDetector().GetOverlappings(null!));
+            Assert.Throws<ArgumentNullException>(() => new FizzBuzzDetector().getOverlappings(null!));
         }
 
         [Fact]
         public void GetOverlappings_TooShort_Throws()
         {
-            Assert.Throws<ArgumentException>(() => new FizzBuzzDetector().GetOverlappings("hi"));
+            Assert.Throws<ArgumentException>(() => new FizzBuzzDetector().getOverlappings("hi"));
         }
 
         [Fact]
@@ -42,7 +42,7 @@ namespace FizzBuzzTask.Tests
         {
             var input = "a b c d e f g h i j k l m n o";
 
-            var result = new FizzBuzzDetector().GetOverlappings(input);
+            var result = new FizzBuzzDetector().getOverlappings(input);
 
             Assert.Equal("a b Fizz d Buzz Fizz g h Fizz Buzz k Fizz m n FizzBuzz", result.Result);
         }

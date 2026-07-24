@@ -11,7 +11,7 @@
                 "It's fleece was white as snow";
 
             var detector = new FizzBuzzDetector();
-            var result = detector.GetOverlappings(input);
+            var result = detector.getOverlappings(input);
 
             Console.WriteLine("output string:");
             Console.WriteLine(result.Result);

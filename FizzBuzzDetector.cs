@@ -13,7 +13,7 @@ namespace FizzBuzzTask
         /// <returns>A FizzBuzzResult containing the output string and the number of replaced words.</returns>
         /// <exception cref="ArgumentNullException">Thrown when the input is null.</exception>
         /// <exception cref="ArgumentException">Thrown when the input is not between 7 and 100 characters long.</exception>
-        public FizzBuzzResult GetOverlappings(string input)
+        public FizzBuzzResult getOverlappings(string input)
         {
             int wordCount = 0;
             int changedWordCount = 0;
